@@ -1,0 +1,353 @@
+@font-face {
+    font-family: "OldschoolGrotesk";
+    src: url(./fonts/OldschoolGrotesk-ExtraBold.woff2);
+}
+
+@font-face {
+    font-family: "Aeonik Regular";
+    src: url(./fonts/Aeonik-Regular.woff2) format("woff2");
+}
+
+@font-face {
+    font-family: "Aeonik Medium";
+    src: url(./fonts/Aeonik-Medium.woff2) format("woff2");
+}
+
+@font-face {
+    font-family: "Aeonik Bold";
+    src: url(./fonts/Aeonik-Bold.woff2) format("woff2");
+}
+
+:root {
+    --cl-orange: #ff6d38;
+    --cl-purple: #7a78ff;
+    --cl-lime: #c7ff69;
+    --cl-white: #fdf9f0;
+    --cl-black: #141414;
+    --cl-yellow: #ffc412;
+    --cl-green: #00a652;
+    --cl-blue: #478bff;
+    --cl-yellow-300: #ffeeba;
+    --cl-orange-300: #ffcdba;
+    --cl-blue-300: #b9ddfd;
+    --cl-purple-300: #ccf;
+    --cl-purple-100: #e7ebff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow-x: hidden;
+    /* overflow-y: hidden; */
+    font-family: "OldschoolGrotesk", sans-serif;
+    background-color: var(--cl-black);
+}
+
+.navbar {
+    position: fixed;
+    top: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 650px;
+    padding: 0 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    z-index: 100;
+}
+
+.nav-pill {
+    background: #232323;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 0.35rem 2.2rem 0.35rem 0.8rem;
+    /* Reduced vertical padding */
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    /* Cleanly refined pointy right side */
+    clip-path: polygon(0% 0%,
+            calc(100% - 20px) 0%,
+            100% 50%,
+            calc(100% - 20px) 100%,
+            0% 100%);
+    position: relative;
+}
+
+.nav-logo {
+    display: flex;
+    align-items: center;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.nav-links a,
+.nav-links span,
+.nav-dropdown {
+    color: rgba(255, 255, 255, 0.85);
+    text-decoration: none;
+    font-family: "Aeonik Bold", sans-serif;
+    font-size: 0.78rem;
+    /* Smaller font */
+    font-weight: 700;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.nav-links a.active {
+    color: var(--cl-white);
+    background: #444;
+    /* Slightly lighter for better visibility */
+    padding: 0.3rem 0.8rem;
+    border-radius: 30px;
+}
+
+.nav-sep {
+    width: 1px;
+    height: 1.2rem;
+    background: rgba(255, 255, 255, 0.2);
+    margin: 0 0.2rem;
+}
+
+.nav-links a:hover {
+    color: var(--cl-white);
+}
+
+.nav-dropdown {
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+}
+
+.launch-btn {
+    position: relative;
+    background: transparent;
+    border: 1px solid var(--cl-lime);
+    color: var(--cl-lime);
+    padding: 1rem 1.6rem;
+    margin-left: -1rem;
+    /* Reduced padding */
+    border-radius: 100px;
+    font-family: "Aeonik Bold", sans-serif;
+    font-weight: 700;
+    font-size: 0.85rem;
+    /* Smaller font */
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+section {
+    position: relative;
+    width: 100vw;
+    height: 100svh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--cl-black);
+    color: var(--cl-white);
+    overflow: hidden;
+}
+
+.hero {
+    flex-direction: column;
+}
+
+.hero-header {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 1000px;
+    margin-top: -12rem;
+    /* Moved up slightly */
+    gap: 0.3rem;
+    /* Tighter gap */
+}
+
+h1 {
+    font-family: "OldschoolGrotesk", sans-serif;
+    font-size: 7.5vw;
+    font-weight: 900;
+    letter-spacing: -0.04em;
+    line-height: 0.85;
+    /* Tight vertical spacing for wrapped text */
+    margin-top: -2rem;
+    color: var(--cl-white);
+}
+
+p {
+    font-family: "Aeonik Bold", sans-serif;
+    font-size: 0.85rem;
+    /* Smaller font */
+    font-weight: 500;
+    margin-top: 4rem;
+    opacity: 0.9;
+}
+
+.hero-cta {
+    margin-top: 0.5rem;
+}
+
+.extension-btn {
+    background: var(--cl-lime);
+    color: var(--cl-black);
+    font-family: "Aeonik Regular", sans-serif;
+    border: none;
+    padding: 0.7rem 3rem;
+    /* Reduced padding for smaller size */
+    border-radius: 100px;
+    font-weight: 700;
+    font-size: 0.82rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+    margin-top: 0.4rem;
+}
+
+.chrome-icon {
+    width: 20px;
+    height: 20px;
+}
+
+.animated-icons {
+    position: absolute;
+    bottom: 0;
+    /* Fully flush bottom */
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    /* Align to bottom for consistent ground level */
+    gap: 0.5vw;
+    padding: 0;
+    z-index: 2;
+}
+
+.animated-icon {
+    width: 19.5vw;
+    /* UNIFORM SLOT WIDTH: This is key to preventing overlaps */
+    height: 38vh;
+    /* TALL SCALE: matches the dramatic vertical presence in the screenshot */
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: visible;
+    /* Let the Ghost shape breathe if needed */
+}
+
+.animated-icon img {
+    height: 100%;
+    /* Fill the vertical space */
+    width: auto;
+    /* Maintain proportional width */
+    max-width: 100%;
+    /* CLIP PROTECTION: Ensures NO icon can be wider than its slot */
+    object-fit: contain;
+    display: block;
+}
+
+.desktop-only {
+    display: block !important;
+}
+
+
+
+
+/* Media Queries - Absolute End */
+@media (max-width: 1000px) {
+    h1 {
+        font-size: 14vw;
+        /* Slightly larger for tablet */
+        text-align: center;
+        margin-top: -1rem;
+    }
+
+    p {
+        font-size: 1rem;
+        margin-top: 2rem;
+    }
+
+    .hero-header {
+        max-width: 90%;
+        margin-top: -10rem;
+    }
+
+    .animated-icon {
+        width: 18vw;
+        height: 18vh;
+    }
+
+    .mobile-only {
+        display: block !important;
+    }
+
+    .desktop-only {
+        display: none !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        max-width: 95%;
+        top: 1rem;
+        gap: 0.5rem;
+    }
+
+    .nav-pill {
+        padding: 0.3rem 1.5rem 0.3rem 0.6rem;
+        gap: 0.8rem;
+    }
+
+    /* Hide less critical links on mobile for space */
+    .nav-links a:not(.active),
+    .nav-sep,
+    .nav-dropdown {
+        display: none;
+    }
+
+    .nav-links {
+        gap: 0;
+    }
+
+    .launch-btn {
+        padding: 0.8rem 1.2rem;
+        font-size: 0.75rem;
+        margin-left: -0.5rem;
+    }
+
+    h1 {
+        font-size: 16vw;
+        /* Large impactful text for mobile */
+    }
+
+    .extension-btn {
+        padding: 0.8rem 2rem;
+        font-size: 0.8rem;
+        width: 90%;
+        /* Center and fill more width on mobile */
+        justify-content: center;
+    }
+
+    .animated-icon {
+        width: 20vw;
+        height: 15vh;
+    }
+
+    .animated-icons {
+        gap: 1vw;
+    }
+}
