@@ -1,6 +1,7 @@
 # NVG8.io Landing Page Recreation
 
 A high-fidelity recreation of the **NVG8.io** landing page, featuring premium typography, a custom geometric navigation system, and a dynamic staggered icon carousel. Built with modern web standards and GSAP for silky-smooth animations.
+<img width="1920" height="1080" alt="Screenshot (337)" src="https://github.com/user-attachments/assets/4b51cafc-9e1a-4470-b4eb-8c9126809521" />
 
 ## 🚀 Key Features
 
